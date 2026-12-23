@@ -15,7 +15,4 @@ __pycache__/
 .vscode/
 .idea/
 
-## Submissions (regenerate from code; keep repo light, except the final one)
-submissions/*
-!submissions/.gitkeep
-!submissions/submission_v2.csv
+
